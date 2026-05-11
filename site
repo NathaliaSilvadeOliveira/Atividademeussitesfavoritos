@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus sites favoritos</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; padding: 20px; background-color: #f4f4f4; }
+        .site-container { margin-bottom: 40px; background: white; padding: 20px; border-radius: 10px; display: inline-block; width: 320px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); margin: 10px; vertical-align: top; }
+        img { width: 100%; height: 150px; object-fit: contain; border: 1px solid #eee; border-radius: 8px; display: block; margin: 10px auto; background-color: #fff; }
+        h1 { color: #222; margin-bottom: 30px; }
+        h3 { color: #444; }
+        a { color: #007BFF; text-decoration: none; font-weight: bold; font-size: 1.1em; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <h1>Meus sites favoritos: Nathalia</h1>
+
+    <div id="lista-sites">
+        <!-- Site 1 - Google -->
+        <div class="site-container">
+            <h3>Google</h3>
+            <img src="https://www.google.com.br/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png" alt="Logotipo do Google">
+            <a href="https://www.google.com" target="_blank">Visite o Google</a>
+        </div>
+
+        <!-- Site 2 - YouTube -->
+        <div class="site-container">
+            <h3>YouTube</h3>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png" alt="Logotipo do YouTube">
+            <a href="https://www.youtube.com" target="_blank">Visite o YouTube</a>
+        </div>
+
+        <!-- Site 3 - GitHub -->
+        <div class="site-container">
+            <h3>GitHub</h3>
+            <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="Logotipo do GitHub">
+            <a href="https://www.github.com" target="_blank">Visite o GitHub</a>
+        </div>
+
+        <!-- Site 4 - Wikipedia -->
+        <div class="site-container">
+            <h3>Wikipedia</h3>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png" alt="Logotipo da Wikipédia">
+            <a href="https://www.wikipedia.org" target="_blank">Visite a Wikipédia</a>
+        </div>
+
+        <!-- Site 5 - Instagram -->
+        <div class="site-container">
+            <h3>Instagram</h3>
+            <!-- Link da imagem oficial do ícone do Instagram -->
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Logotipo do Instagram">
+            <a href="https://www.instagram.com/" target="_blank">Visite o Instagram</a>
+        </div>
+    </div> <!-- Fechamento da div lista-sites -->
+
+</body>
+</html>
